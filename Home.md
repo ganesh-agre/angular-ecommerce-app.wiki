@@ -16,7 +16,7 @@ This Wiki provides all functional, architectural, and module-level design docume
 
 ## 🧩 Module-level Low-Level Designs (LLD)
 
-- 🔐 [Auth Module](Modules/auth-LLD)
+- 🔐 [Auth Module](Modules-auth‐LLD)
 - 🛍️ [Products Module](Modules/products-LLD)
 - 🧺 [Cart Module](Modules/cart-LLD)
 - 💳 [Checkout Module](Modules/checkout-LLD)
