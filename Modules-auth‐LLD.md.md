@@ -1,5 +1,3 @@
-
-```md
 # 🔐 Auth Module – Low-Level Design (LLD)
 
 This document outlines the low-level implementation details of the `auth` feature module in the Angular e-commerce frontend.
@@ -8,7 +6,7 @@ This document outlines the low-level implementation details of the `auth` featur
 
 ## 📦 Module Structure
 
-```
+```plaintext
 src/
 ├── app/
 │   ├── core/
