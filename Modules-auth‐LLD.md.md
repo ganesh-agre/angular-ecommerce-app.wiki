@@ -232,6 +232,4 @@ _Add the detailed interaction/flow diagram here once drawn._
 | `Models`           | Type-safe payload structures                        |
 
 ---
-```
 
----
