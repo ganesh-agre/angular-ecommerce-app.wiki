@@ -8,7 +8,7 @@ This Wiki provides all functional, architectural, and module-level design docume
 
 ## 📘 Overview
 
-- ✅ [Functional Requirements](Functional-Requirements)
+- ✅ [Functional Requirements](Functional‐Requirements)
 - 🚫 [Non-Functional Requirements](Non-Functional-Requirements)
 - 🧱 [High-Level Design (HLD)](High-Level-Design)
 
