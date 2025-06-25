@@ -58,26 +58,33 @@ Responsible for actual API calls and token handling.
 ```ts
 @Injectable({ providedIn: 'root' })
 export class AuthService {
-  login(data: LoginRequest): Observable<LoginResponse> {
-    return this.http.post<LoginResponse>(`${API}/auth/login`, data);
+  constructor(private store: Store) {}
+
+  login(credentials: LoginRequest): void {
+    this.store.dispatch(AuthActions.login({ credentials }));
   }
 
-  register(data: RegisterRequest): Observable<RegisterResponse> {
-    return this.http.post<RegisterResponse>(`${API}/auth/register`, data);
+  register(data: RegisterRequest): void {
+    this.store.dispatch(AuthActions.register({ data }));
   }
 
   logout(): void {
-    localStorage.removeItem('token');
+    this.store.dispatch(AuthActions.logout());
   }
 
-  getToken(): string | null {
-    return localStorage.getItem('token');
+  user$(): Observable<User | null> {
+    return this.store.select(selectUser);
   }
 
-  isLoggedIn(): boolean {
-    return !!this.getToken();
+  error$(): Observable<string | null> {
+    return this.store.select(selectAuthError);
+  }
+
+  isLoggedIn$(): Observable<boolean> {
+    return this.store.select(selectIsAuthenticated);
   }
 }
+
 ```
 
 ---
